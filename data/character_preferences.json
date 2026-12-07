@@ -56,6 +56,10 @@
     }
   },
   "syllables": {
+    "녀": {
+      "reading": "ㄋㄧㄡ",
+      "character": "妞"
+    },
     "정": {
       "reading": "ㄐㄩㄥ",
       "character": "冏"
