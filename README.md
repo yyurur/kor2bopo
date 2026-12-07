@@ -1,6 +1,6 @@
 # kor2bopo
 
-韓文 → 繁中空耳、注音與拼音。適用於一般文字、對話與歌詞。
+線上韓文空耳工具，貼上韓文即可轉成中文空耳，可選擇注音或拼音對照原文發音。
 
 Convert Korean text into Traditional Chinese pronunciation cues using Chinese characters, Zhuyin (Bopomofo), or romanization.
 
