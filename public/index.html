@@ -104,7 +104,7 @@ small:empty { display: none; }
 footer { margin-top: .8rem; }
 footer small { display: block; }
 footer small + small { margin-top: .25rem; }
-footer a { color: var(--ink); }
+footer a, .report-link { color: var(--ink); }
 @media (max-width: 46rem) {
   .workspace { grid-template-columns: 1fr; }
   .panel + .panel { border-left: 0; border-top: 1px solid var(--line); }
@@ -135,6 +135,7 @@ footer a { color: var(--ink); }
 <div class="toolbar"><select id="layout" aria-label="結果排版"><option value="output">只顯示空耳</option><option value="paired">原文＋空耳逐行對照</option></select>
 <button type="button" id="copy" disabled>複製結果</button><button type="button" id="download" disabled>下載 .txt</button><small id="export-status" role="status"></small></div>
 <pre id="result" aria-label="轉換結果" aria-live="polite"></pre>
+<small><a class="report-link" href="https://forms.gle/4Qsp1CMhABni9yit9" target="_blank" rel="noopener noreferrer">回報空耳錯誤</a></small>
 </section>
 </div>
 <footer><small>應用程式不儲存輸入文字。</small>
