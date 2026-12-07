@@ -14,7 +14,7 @@ Convert Korean text into Traditional Chinese pronunciation cues using Chinese ch
 
 | 韓文 | 國字＋注音 | 國字＋羅馬拼音 |
 | --- | --- | --- |
-| 안녕하세요. | 安牛ng哈ㄙㄝ唷. | 安牛ng哈say唷. |
+| 안녕하세요. | 安妞ng哈ㄙㄟ唷. | 安妞ng哈say唷. |
 
 程式先依逐句或逐詞模式判斷韓文讀音，再用相近的中文讀音選字，最後套用固定詞組和所選的顯示格式。逐句會考慮詞與詞之間的音變，逐詞會分開處理每個詞。詳見[轉換規則](docs/CONVERSION-RULES.md)。
 
