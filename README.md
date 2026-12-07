@@ -4,6 +4,8 @@
 
 Convert Korean text into Traditional Chinese pronunciation cues using Chinese characters, Zhuyin (Bopomofo), or romanization.
 
+한국어 발음을 번체 한자, 주음부호 또는 로마자로 표기하는 도구입니다.
+
 **[開啟 kor2bopo 網頁](https://kor2bopo.vercel.app/)**
 
 可貼上文字或載入 UTF-8 `.txt`，支援逐句、逐詞、收音顯示與原文／空耳對照。可複製結果或下載 `.txt`。
