@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>kor2bopo - 韓文空耳轉換</title>
+<meta name="description" content="線上韓文空耳工具，貼上韓文即可轉成中文空耳，可選擇注音或拼音對照原文發音。">
+<style>
+:root {
+  color-scheme: light;
+  --ink: #151514;
+  --muted: #555552;
+  --line: #c4c4bf;
+  --paper: #fafaf8;
+  --surface: #eaeae7;
+  --accent: #ff9338;
+  --focus: #9c4100;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background-color: var(--surface);
+  background-image: linear-gradient(to right, #16161512 1px, transparent 1px),
+    linear-gradient(to bottom, #16161512 1px, transparent 1px);
+  background-size: 3rem 3rem;
+  color: var(--ink);
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+.shell { max-width: 74rem; margin: auto; padding: clamp(1rem, 5vw, 4rem) clamp(1rem, 4vw, 2rem); }
+header {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: .25rem solid var(--ink);
+  border-bottom: 0;
+  padding: clamp(1rem, 3vw, 2.25rem);
+}
+h1 {
+  margin: 0 0 .6rem;
+  font: 780 clamp(2.65rem, 8vw, 4.8rem)/1.05 system-ui, "Segoe UI", sans-serif;
+  letter-spacing: -.025em;
+}
+header p, footer { color: var(--muted); margin: 0; }
+.workspace {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.panel { min-width: 0; padding: clamp(1rem, 3vw, 1.65rem); display: flex; flex-direction: column; gap: .8rem; }
+.panel + .panel { border-left: 1px solid var(--line); }
+h2 { margin: 0; font-size: 1.15rem; }
+.toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; }
+.mode-help { display: grid; gap: .2rem; }
+.mode-help strong { color: var(--ink); }
+.file-field { display: grid; gap: .3rem; }
+.file-field label { font-size: .88rem; color: var(--muted); }
+input[type=file] { font: inherit; max-width: 100%; min-width: 0; }
+input[type=file]::file-selector-button { margin-inline-end: .55rem; }
+button, select, input[type=file]::file-selector-button {
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: #fff;
+  color: var(--ink);
+  min-height: 2.75rem;
+  padding: .4rem .72rem;
+  max-width: 100%;
+}
+button:not(:disabled), summary, input[type=file]::file-selector-button { cursor: pointer; }
+button:not(:disabled):hover, input[type=file]::file-selector-button:hover { background: var(--surface); }
+button:disabled { color: #656560; background: #ededeb; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+#convert {
+  align-self: flex-start;
+  background: var(--accent);
+  color: var(--ink);
+  border-color: var(--ink);
+  padding-inline: 1.45rem;
+  font-weight: 750;
+}
+#convert:not(:disabled):hover { background: #ffab65; }
+#convert:disabled { opacity: .65; }
+textarea, pre {
+  margin: 0;
+  width: 100%;
+  min-height: 14rem;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  padding: .85rem;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+textarea { resize: vertical; }
+pre { flex: 1; max-height: 38rem; overflow: auto; }
+pre:empty::before { content: "轉換後，結果會顯示在這裡"; color: var(--muted); }
+details { border: 1px solid var(--line); padding: .35rem .7rem; }
+summary { font-weight: 650; min-height: 2rem; line-height: 2rem; }
+#codas { display: flex; flex-wrap: wrap; gap: .25rem .85rem; margin: .35rem 0 .65rem; }
+#codas input { accent-color: var(--focus); }
+small { color: var(--muted); }
+small:empty { display: none; }
+#source-count { align-self: flex-end; font-variant-numeric: tabular-nums; }
+footer { margin-top: .8rem; }
+@media (max-width: 46rem) {
+  .workspace { grid-template-columns: 1fr; }
+  .panel + .panel { border-left: 0; border-top: 1px solid var(--line); }
+  textarea, pre { min-height: 10rem; }
+}
+</style></head>
+<body>
+<main class="shell">
+<header><h1>kor2bopo</h1><p>韓文 → 繁中空耳、注音與拼音</p></header>
+<div class="workspace">
+<section class="panel" aria-labelledby="source-heading">
+<h2 id="source-heading">韓文原文</h2>
+<div class="file-field"><label for="source-file">載入 .txt（UTF-8）</label><input id="source-file" type="file" accept=".txt,text/plain"><small id="file-status" role="status"></small></div>
+<textarea aria-label="韓文原文" aria-describedby="source-count" id="source" rows="7" maxlength="4000">오늘은 책을 읽고 친구를 만나요.</textarea>
+<small id="source-count"></small>
+<div class="toolbar"><select id="mode" aria-label="轉換方式" aria-describedby="mode-hint"><option value="sentence">逐句（預設）</option><option value="word">逐詞</option></select><select id="format" aria-label="顯示格式"><option value="roman">國字＋羅馬拼音</option><option value="zhuyin">國字＋注音</option></select></div>
+<div id="mode-hint" class="mode-help">
+<small><strong>逐句：</strong>考慮詞與詞之間的音變，適合一般句子或想跟著原唱連音的歌詞。</small>
+<small><strong>逐詞：</strong>每個詞分開轉換，適合逐詞對照歌詞，或查看單一詞的讀音。</small>
+</div>
+<details><summary>收音顯示</summary>
+<div id="codas"><label><input type="checkbox" value="L" checked> L</label><label><input type="checkbox" value="n" checked> n</label><label><input type="checkbox" value="m" checked> m</label><label><input type="checkbox" value="ng" checked> ng</label><label><input type="checkbox" value="k"> k</label><label><input type="checkbox" value="t"> t</label><label><input type="checkbox" value="p"> p</label></div>
+<div class="toolbar"><button type="button" id="all-codas">全部顯示</button><button type="button" id="no-codas">全部隱藏</button><button type="button" id="default-codas">恢復預設</button></div><small>選擇要標示的收音（音節末尾的子音）。這只調整標記顯示，不改變發音分析。完整羅馬拼音、原文英文及融入國字讀音的收音會保留。</small></details>
+<button id="convert">轉換</button>
+</section>
+<section class="panel" aria-labelledby="result-heading">
+<h2 id="result-heading">轉換結果</h2>
+<div class="toolbar"><select id="layout" aria-label="結果排版"><option value="output">只顯示空耳</option><option value="paired">原文＋空耳逐行對照</option></select>
+<button type="button" id="copy" disabled>複製結果</button><button type="button" id="download" disabled>下載 .txt</button><small id="export-status" role="status"></small></div>
+<pre id="result" aria-label="轉換結果" aria-live="polite"></pre>
+</section>
+</div>
+<footer><small>轉換時，文字會傳送至伺服器處理。應用程式不儲存輸入文字。</small></footer>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

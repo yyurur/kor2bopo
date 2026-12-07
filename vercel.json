@@ -1,0 +1,10 @@
+{
+  "installCommand": "true",
+  "buildCommand": "python3 scripts/prepare_nltk.py",
+  "functions": {
+    "api/convert.py": {
+      "maxDuration": 60,
+      "includeFiles": "{data/**,*.py,nltk_data/**}"
+    }
+  }
+}

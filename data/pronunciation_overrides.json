@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "description": "Guarded pronunciation corrections for verified g2pK 0.9.4 mismatches. Prefix is anchored at Hangul word start; bad/good last syllables are open, and actual final coda is preserved.",
+  "prefix_rules": [
+    {
+      "source_prefix": "겉옷",
+      "bad_prefix": "거토",
+      "good_prefix": "거도",
+      "rule": "제15항_겉옷",
+      "source_url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?qna_seq=313680"
+    },
+    {
+      "source_prefix": "젖어미",
+      "bad_prefix": "저저",
+      "good_prefix": "저더",
+      "rule": "제15항_젖어미",
+      "source_url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?qna_seq=313680"
+    },
+    {
+      "source_prefix": "헛웃음",
+      "bad_prefix": "허수",
+      "good_prefix": "허두",
+      "rule": "제15항_헛웃음",
+      "source_url": "https://www.korean.go.kr/kornorms/regltn/regltnView.do?regltn_code=0002"
+    },
+    {
+      "source_prefix": "맛없",
+      "bad_prefix": "마서",
+      "good_prefix": "마더",
+      "rule": "제15항_맛없",
+      "source_url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=29721"
+    },
+    {
+      "source_prefix": "끝없",
+      "bad_prefix": "끄서",
+      "good_prefix": "끄더",
+      "rule": "제15항_끝없",
+      "source_url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=16281"
+    },
+    {
+      "source_prefix": "값어치",
+      "bad_prefix": "갑써",
+      "good_prefix": "가버",
+      "rule": "제15항_값어치",
+      "source_url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?qna_seq=313680"
+    },
+    {
+      "source_prefix": "넋없다",
+      "bad_prefix": "넉써",
+      "good_prefix": "너거",
+      "rule": "제15항_넋없다_붙여쓰기",
+      "source_url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?qna_seq=313680"
+    },
+    {
+      "source_prefix": "한여름",
+      "bad_prefix": "하녀",
+      "good_prefix": "한녀",
+      "rule": "제29항_한여름",
+      "source_url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?qna_seq=336242"
+    },
+    {
+      "source_prefix": "줄넘기",
+      "bad_prefix": "줄럼기",
+      "good_prefix": "줄럼끼",
+      "rule": "줄넘기_경음화",
+      "source_url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?qna_seq=332194"
+    },
+    {
+      "source_prefix": "옛이야기",
+      "bad_prefix": "예시",
+      "good_prefix": "옌니",
+      "rule": "제29항_옛이야기",
+      "source_url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70145"
+    },
+    {
+      "source_prefix": "옛일",
+      "bad_prefix": "예시",
+      "good_prefix": "옌니",
+      "rule": "제29항_옛일",
+      "source_url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70146"
+    },
+    {
+      "source_prefix": "헛일",
+      "bad_prefix": "허시",
+      "good_prefix": "헌니",
+      "rule": "제29항_헛일",
+      "source_url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=87022"
+    },
+    {
+      "source_prefix": "늦여름",
+      "bad_prefix": "느셔",
+      "good_prefix": "는녀",
+      "rule": "제29항_늦여름",
+      "source_url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?qna_seq=335300"
+    },
+    {
+      "source_prefix": "집안일",
+      "bad_prefix": "지바니",
+      "good_prefix": "지반니",
+      "rule": "제29항_집안일",
+      "source_url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=37042"
+    },
+    {
+      "source_prefix": "뒷일",
+      "bad_prefix": "뒤시",
+      "good_prefix": "뒨니",
+      "rule": "제30항_뒷일",
+      "source_url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?qna_seq=328156"
+    },
+    {
+      "source_prefix": "앞일",
+      "bad_prefix": "아피",
+      "good_prefix": "암니",
+      "rule": "제29항_앞일",
+      "source_url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25158"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "syllables": {
+    "원": {
+      "reading": "ㄨㄥ",
+      "tail": "",
+      "character": "翁"
+    },
+    "뭐": {
+      "reading": "ㄇㄡ",
+      "tail": "",
+      "character": "謀"
+    },
+    "언": {
+      "reading": "ㄨㄥ",
+      "tail": ""
+    },
+    "웅": {
+      "reading": "ㄨ",
+      "tail": "ng"
+    },
+    "을": {
+      "reading": "ㄦ",
+      "tail": ""
+    },
+    "쁘": {
+      "reading": "ㄅ",
+      "tail": "",
+      "inherit_coda": true
+    },
+    "프": {
+      "reading": "ㄆ",
+      "tail": "",
+      "inherit_coda": true
+    },
+    "브": {
+      "reading": "ㄅ",
+      "tail": "",
+      "inherit_coda": true
+    },
+    "천": {
+      "reading": "ㄑㄨㄥ",
+      "tail": "",
+      "character": "穹"
+    },
+    "채": {
+      "reading": "ㄑㄧㄝ",
+      "tail": "",
+      "character": "切"
+    },
+    "줘": {
+      "reading": "ㄐㄧㄡ",
+      "tail": "",
+      "character": "揪"
+    },
+    "춰": {
+      "reading": "ㄑㄧㄡ",
+      "tail": "",
+      "character": "秋"
+    },
+    "취": {
+      "reading": "ㄑㄩ",
+      "tail": "",
+      "character": "區"
+    },
+    "쉬": {
+      "reading": "ㄒㄩ",
+      "tail": "",
+      "character": "需"
+    },
+    "쥐": {
+      "reading": "ㄐㄩ",
+      "tail": "",
+      "character": "居"
+    },
+    "너": {
+      "reading": "ㄋㄨㄛ",
+      "tail": "",
+      "character": "諾",
+      "inherit_coda": true
+    },
+    "봐": {
+      "reading": "ㄅㄚ",
+      "tail": "",
+      "character": "巴"
+    }
+  }
+}

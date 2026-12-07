@@ -1,0 +1,37 @@
+크리에이티브 커먼즈 저작자표시-동일조건변경허락 2.0 대한민국 라이선스
+Creative Commons Attribution-ShareAlike 2.0 Korea (CC BY-SA 2.0 KR)
+
+이 저장소의 데이터는 위 라이선스에 따라 배포됩니다.
+라이선스 전문: https://creativecommons.org/licenses/by-sa/2.0/kr/
+
+
+원 저작물 (Original works)
+
+  우리말샘 — 국립국어원
+  https://opendict.korean.go.kr/
+  https://opendict.korean.go.kr/service/copyrightPolicy
+
+  표준국어대사전 — 국립국어원
+  https://stdict.korean.go.kr/
+  https://stdict.korean.go.kr/join/copyrightPolicy.do
+
+  표제어와 뜻풀이는 위 두 사전에서 가져온 것이며, 저작권은 국립국어원과
+  각 저작자에게 있습니다. 두 사전 모두 CC BY-SA 2.0 KR로 배포됩니다.
+
+
+이 저작물에서 더해진 것 (Additions in this derivative work)
+
+  한자 표기 및 급수 배정 — 한자한자 (contact@hanjahanja.co.kr)
+
+
+이용 조건 요약
+
+  저작자표시(BY)      출처와 저작권자를 밝혀 주십시오.
+                      표시 예: 국립국어원 우리말샘 · 표준국어대사전
+
+  동일조건변경허락(SA) 이 자료를 고쳐 새 저작물을 만들었다면, 그 저작물도
+                      같은 라이선스로 배포해 주십시오.
+
+  상업적 이용          허용됩니다.
+
+  위 요약은 편의를 위한 것이며 법적 효력은 라이선스 전문에 있습니다.
