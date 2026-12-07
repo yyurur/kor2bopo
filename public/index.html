@@ -102,6 +102,9 @@ small { color: var(--muted); }
 small:empty { display: none; }
 #source-count { align-self: flex-end; font-variant-numeric: tabular-nums; }
 footer { margin-top: .8rem; }
+footer small { display: block; }
+footer small + small { margin-top: .25rem; }
+footer a { color: var(--ink); }
 @media (max-width: 46rem) {
   .workspace { grid-template-columns: 1fr; }
   .panel + .panel { border-left: 0; border-top: 1px solid var(--line); }
@@ -134,7 +137,8 @@ footer { margin-top: .8rem; }
 <pre id="result" aria-label="轉換結果" aria-live="polite"></pre>
 </section>
 </div>
-<footer><small>轉換時，文字會傳送至伺服器處理。應用程式不儲存輸入文字。</small></footer>
+<footer><small>轉換時，文字會傳送至伺服器處理。應用程式不儲存輸入文字。</small>
+<small>有多份韓文要轉成空耳？<a href="https://github.com/yyurur/kor2bopo#%E7%94%A8-ai-%E6%89%B9%E6%AC%A1%E8%BD%89%E6%8F%9B">查看如何用 AI 批次轉換</a>。</small></footer>
 </main>
 <script src="/app.js"></script>
 </body>
